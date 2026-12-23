@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Service-Mappe Antennen-Lernzirkel Pension Lerchenhof – UeK LF 11 · BS1 Bayreuth</title>
+<script src="assets/frei.js"></script>
+<style>
+:root{--schule:#1565c0;--schule-hell:#e3f2fd;--gruen:#2e7d32;--orange:#c75300;--ink:#1b1f24;--grau:#55606c;--linie:#dfe3e8;--hell:#f6f7f9}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Source Sans 3","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:#eef1f5;line-height:1.45}
+header{background:#fff;border-bottom:4px solid var(--schule);padding:14px 26px;display:flex;flex-wrap:wrap;gap:18px;align-items:flex-end;justify-content:space-between}
+header nav a{font-size:14px;color:var(--schule);font-weight:700;text-decoration:none;margin-right:14px}
+.k{font-size:13px;color:var(--schule);font-weight:800}
+header h1{margin:4px 0 0;font-size:26px;line-height:1.15}
+header p{margin:4px 0 0;color:var(--grau);font-size:14px}
+.prog{min-width:230px}.prog small{color:var(--grau);font-size:13px}
+.prog .bar{height:10px;background:#dde3ea;border-radius:99px;overflow:hidden;margin-top:6px}
+.prog .bar i{display:block;height:100%;width:0;background:var(--gruen)}
+.lehrer{display:none;background:#fff8e1;border-bottom:1px solid #ffcc80;padding:8px 26px;font-size:14px}
+body.l1 .lehrer{display:block}
+.weg{display:grid;grid-template-columns:repeat(12,1fr);max-width:1240px;margin:22px auto 0;padding:0 20px;position:relative}
+.weg button{background:none;border:0;font:inherit;color:inherit;cursor:pointer;padding:6px 4px 12px;text-align:center;position:relative}
+.weg button::before{content:"";position:absolute;top:41px;left:-50%;width:100%;border-top:4px dashed #9db7d6;z-index:0}
+.weg button:first-child::before{display:none}
+.weg .bild{position:relative;z-index:1;width:72px;height:72px;margin:0 auto 6px;border-radius:50%;background:#fff;border:4px solid var(--schule);display:flex;align-items:center;justify-content:center;color:var(--schule)}
+.weg .bild svg{width:38px;height:38px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.weg .sel .bild{background:var(--schule);color:#fff}
+.weg .done .bild{border-color:var(--gruen)}
+.weg .done:not(.sel) .bild{color:var(--gruen)}
+.weg b{display:block;font-size:15px}.weg small{color:var(--grau);font-size:13px}
+.weg button:focus-visible .bild{outline:3px solid #ffb300;outline-offset:2px}
+main{max-width:1200px;margin:8px auto 24px;background:#fff;border-radius:14px;box-shadow:0 2px 12px rgba(0,0,0,.06);padding:24px 28px}
+main h2{margin:2px 0 8px;font-size:25px;line-height:1.2}
+.q{background:var(--schule-hell);padding:12px 14px;border-radius:10px;margin:10px 0 14px;max-width:75ch}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:13px;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--hell);border:1px solid var(--linie)}
+.chip.p{background:var(--schule);color:#fff;border-color:var(--schule)}
+.sp{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px}
+h3{font-size:16px;margin:18px 0 8px}
+ol.leit{margin:0;padding-left:20px}ol.leit li{margin:7px 0}
+ol.leit em{color:var(--schule);font-style:normal;font-size:13px;font-weight:700;margin-right:5px}
+.mat{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+.mat a{display:flex;gap:8px;align-items:center;text-decoration:none;color:var(--ink);background:var(--hell);border:1px solid var(--linie);border-radius:10px;padding:10px;font-size:15px;font-weight:600}
+.mat a:hover{border-color:var(--schule);background:#fff}
+.mat a b{font-size:12px;color:#fff;background:var(--grau);border-radius:6px;padding:2px 6px}
+.mat a.ab b{background:var(--schule)}.mat a.ts b{background:var(--orange)}.mat a.me b{background:var(--gruen)}
+.erg{display:block;font-size:12.5px;font-weight:700;color:var(--gruen)}.erg.offen{color:var(--orange)}
+figure{margin:6px 0 0}figure img{width:100%;height:auto;border:1px solid var(--linie);border-radius:10px;background:#fff}
+figcaption{font-size:13px;color:var(--grau);margin-top:4px}
+.hinweis{font-size:14px;color:var(--grau);margin-top:20px;border-top:1px solid var(--linie);padding-top:10px}
+.schalter{border:1px solid var(--linie);border-radius:12px;padding:14px}
+.schalter .reihe{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 8px}
+.schalter .reihe span{min-width:96px;font-weight:700;font-size:14px}
+.schalter button{font:inherit;font-size:14px;font-weight:700;border:2px solid var(--schule);background:#fff;color:var(--schule);border-radius:8px;padding:6px 12px;cursor:pointer}
+.schalter button[aria-pressed=true]{background:var(--schule);color:#fff}
+.ebenen{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px}
+.ebenen div{border:2px solid var(--linie);border-radius:8px;text-align:center;padding:8px 2px;font-size:13px;color:var(--grau)}
+.ebenen div.an{border-color:var(--gruen);background:#e8f5e9;color:#1b5e20;font-weight:800}
+.schalter p{margin:10px 0 0;font-size:14px}
+footer{max-width:1200px;margin:0 auto;padding:0 28px 30px;font-size:13px;color:var(--grau)}
+@media(max-width:820px){.sp{grid-template-columns:1fr;gap:6px}header{padding:12px 14px}main{padding:18px 16px;border-radius:0}
+.weg{grid-template-columns:repeat(4,1fr);padding:0 6px}.weg button::before{display:none}.weg .bild{width:58px;height:58px}.weg small{display:none}}
+.weg .wahl .bild{border-style:dashed}.weg .bild{width:62px;height:62px}.weg button::before{top:36px}.runden{margin:8px 0 0;padding:0;list-style:none}.runden li{padding:6px 0;border-top:1px solid var(--linie)}.runden b{display:inline-block;min-width:82px;font-size:14px;color:var(--grau)}.runden a{color:var(--schule);font-weight:700}@media(max-width:1000px){.weg{grid-template-columns:repeat(6,1fr)}.weg button::before{display:none}}@media(max-width:820px){.weg{grid-template-columns:repeat(4,1fr)}}</style>
+</head>
+<body>
+<header>
+ <div>
+  <nav><a href="https://bs1-et.github.io/EIE12/">🏠 EIE 12</a><a href="https://bs1-et.github.io/BS1-Methoden/" target="_blank" rel="noopener">📘 Methoden</a></nav>
+  <div class="k">UeK · LF 11 · Informationselektroniker/-in · Jgst. 12</div>
+  <h1>Service-Mappe: Fernsehen für die Pension Lerchenhof</h1>
+  <p>Antennen-Lernzirkel · 6 Pflicht- und 4 Wahlstationen · Kramhöller Antennenservice GmbH</p>
+ </div>
+ <div class="prog"><small id="progtext"></small><div class="bar"><i id="progbar"></i></div></div>
+</header>
+<div class="lehrer">👩‍🏫 <b>Lehrermodus</b> ist an. Die Klasse sieht diese Mappe noch nicht. Ausschalten mit <code>?L0</code> an der Adresse.</div>
+<div class="weg" id="weg"></div>
+<main id="panel"></main>
+<footer>Betrieb, Personen und Haus sind frei erfunden. Bitte gib in Tests nur deinen Vornamen ein. Alle Ergebnisse bleiben in deinem Browser. Erstellt für die Staatliche Berufsschule I Bayreuth.</footer>
+<script>
+const PDF=n=>'pdf/'+n+'.pdf', M='https://bs1-et.github.io/BS1-Methoden/#';
+const IC={start:'<path d="M5 6h30v24H19l-8 6v-6H5z"/><path d="M12 14h16M12 21h11"/>',
+ sat:'<path d="M15 15l10 10-5 5-10-10z"/><path d="M9 13L4 8l5-5 5 5M27 31l5 5 5-5-5-5"/><path d="M27 14a8 8 0 0 0-8-8M33 13A14 14 0 0 0 20 1"/>',
+ lnb:'<path d="M27 4c7 10 7 22 2 32L6 33"/><rect x="2" y="26" width="9" height="9"/><path d="M10 27L27 18"/>',
+ ms:'<rect x="4" y="12" width="32" height="16"/><path d="M9 12V4M16 12V4M24 12V4M31 12V4M12 28v8M20 28v8M28 28v8"/>',
+ mess:'<rect x="5" y="4" width="30" height="24" rx="3"/><path d="M10 21l4-9 4 7 4-11 4 13h4M14 36h12M20 28v8"/>',
+ amp:'<path d="M10 6v28l22-14z"/><path d="M2 20h8M32 20h6"/>',
+ lupe:'<circle cx="17" cy="17" r="11"/><path d="M25 25l10 10M12 17h10"/>',
+ tv:'<rect x="3" y="7" width="34" height="22" rx="2"/><path d="M13 36h14M20 29v7M12 18l5 5 11-10"/>'};
+const LS=[{"id": "start", "kurz": "Start", "titel": "Der Auftrag", "ic": "start", "info": "Leitsituation", "frage": "Frau Dornhöfer hat drei Angebote für die Pension Lerchenhof: Sternnetz, Einkabelsystem oder Netzwerk. „Was davon passt denn nun zu meinem Haus?“", "leit": [["Lesen", "Lest die Leitsituation und das Infoblatt."], ["Prüfen", "Macht den Eingangscheck, jeder für sich."], ["Planen", "Seht nach, wann ihr an welcher Station seid."]], "mat": [["Leitsituation", "010_LZ_Leitsituation_26", "ab"], ["Infoblatt", "020_LZ_Infoblatt_26", ""], ["Service-Mappe", "013_LZ_Service-Mappe_26", "ab"], ["Hilfekarten H1–H9", "090_LZ_Hilfekarten_26", "me"], ["Punktmatrix", "091_LZ_Punktmatrix_26", "me"]], "test": ["Eingangscheck", "012_LZ_Eingangscheck_26"], "extra": "plan"}, {"id": "s1", "nr": 1, "art": "Pflicht", "kurz": "S1", "titel": "Sternnetz an der Messwand", "ic": "ms", "info": "Pflicht", "ort": "Klassenzimmer, Messwand", "frage": "Frau Dornhöfer: „Reicht das Signal in allen vier Zimmern im Anbau?“", "leit": [["Durchführen", "Messt vier Dosen im Low-Band und im High-Band."], ["Planen", "Berechnet den Pegel für das nächste und das weiteste Zimmer."], ["Überprüfen", "Passt ein Sternnetz zum Anbau?"]], "mat": [["Stationsblatt 1", "021_LZ_Station01_26", "ab"], ["Infoblatt", "020_LZ_Infoblatt_26", ""], ["Hilfekarten", "090_LZ_Hilfekarten_26", "me"]], "test": ["Kurztest S1", "021_LZ_Kurztest01_26"], "bild": ["stern.svg", "Sternnetz: jede Dose mit eigener Leitung"], "geraet": true}, {"id": "s2", "nr": 2, "art": "Wahl", "kurz": "S2", "titel": "Userbänder und Dosen programmieren", "ic": "lnb", "info": "Wahl", "ort": "Klassenzimmer, Einkabel-Feld", "frage": "Frau Dornhöfer: „Was passiert, wenn ein Gast am Fernseher herumstellt?“", "leit": [["Informieren", "Welche Userbänder hat der Umsetzer?"], ["Planen", "Welches Zimmer bekommt welches Userband?"], ["Durchführen", "Programmiert eine Dose und stellt sie danach zurück."]], "mat": [["Stationsblatt 2", "022_LZ_Station02_26", "ab"], ["Infoblatt", "020_LZ_Infoblatt_26", ""], ["Hilfekarten", "090_LZ_Hilfekarten_26", "me"]], "test": ["Kurztest S2", "022_LZ_Kurztest02_26"], "bild": ["messwagen_einkabel.svg", "Userbänder am Beispiel des Messwagens"], "geraet": true}, {"id": "s3", "nr": 3, "art": "Pflicht", "kurz": "S3", "titel": "Einkabelsystem: Dosen in Reihe", "ic": "amp", "info": "Pflicht", "ort": "Messwagen, Vorderseite", "frage": "Frau Dornhöfer: „Können vier Zimmer wirklich an einer einzigen Leitung hängen?“", "leit": [["Durchführen", "Messt Dosen in Reihe bei zwei Userbändern."], ["Planen", "Wählt die Dosen für Strang 1 der Pension."], ["Entscheiden", "Reicht ein Umsetzer für beide Stränge?"]], "mat": [["Stationsblatt 3", "023_LZ_Station03_26", "ab"], ["Infoblatt", "020_LZ_Infoblatt_26", ""], ["Hilfekarten", "090_LZ_Hilfekarten_26", "me"]], "test": ["Kurztest S3", "023_LZ_Kurztest03_26"], "bild": ["messwagen_einkabel.svg", "Einkabelsystem am Messwagen"], "geraet": true}, {"id": "s4", "nr": 4, "art": "Pflicht", "kurz": "S4", "titel": "DVB-T2 verteilen", "ic": "sat", "info": "Pflicht", "ort": "Messwagen, Vorderseite", "frage": "Frau Dornhöfer: „Warum ruckelt beim Gärtner manchmal das Bild?“", "leit": [["Durchführen", "Messt DVB-T2 an fünf Dosen."], ["Durchführen", "Was ändert sich ohne Abschlusswiderstand?"], ["Planen", "Rechnet den Pegel für den Gärtner."]], "mat": [["Stationsblatt 4", "024_LZ_Station04_26", "ab"], ["Infoblatt", "020_LZ_Infoblatt_26", ""], ["Hilfekarten", "090_LZ_Hilfekarten_26", "me"]], "test": ["Kurztest S4", "024_LZ_Kurztest04_26"], "bild": ["messwagen_terr.svg", "Verteiler, Abzweiger und Abschluss"], "geraet": true}, {"id": "s5", "nr": 5, "art": "Wahl", "kurz": "S5", "titel": "SAT>IP im Netzwerk", "ic": "tv", "info": "Wahl", "ort": "Messwagen, SAT>IP-Server", "frage": "Frau Dornhöfer: „Können die Gäste beim Frühstück auf dem Tablet fernsehen?“", "leit": [["Durchführen", "Bringt ein Programm auf das Tablet."], ["Planen", "Reicht das Netzwerk für alle Gäste?"], ["Entscheiden", "Vergleicht Sternnetz, Einkabel und SAT>IP."]], "mat": [["Stationsblatt 5", "025_LZ_Station05_26", "ab"], ["Infoblatt", "020_LZ_Infoblatt_26", ""], ["Hilfekarten", "090_LZ_Hilfekarten_26", "me"]], "test": ["Kurztest S5", "025_LZ_Kurztest05_26"], "bild": ["satip.svg", "Vom Satelliten ins Heimnetz"], "geraet": false}, {"id": "s6", "nr": 6, "art": "Wahl", "kurz": "S6", "titel": "Potentialausgleich und Netzwerkdosen", "ic": "start", "info": "Wahl", "ort": "Messwagen, Rückseite", "frage": "Frau Dornhöfer: „Ist der Mast auf unserem Dach sicher angeschlossen?“", "leit": [["Informieren", "Verfolgt die grün-gelben Leiter."], ["Durchführen", "Messt die Verbindungen und prüft die Netzwerkdosen."], ["Schlussfolgern", "Was antwortet ihr der Kundin?"]], "mat": [["Stationsblatt 6", "026_LZ_Station06_26", "ab"], ["Infoblatt", "020_LZ_Infoblatt_26", ""], ["Hilfekarten", "090_LZ_Hilfekarten_26", "me"]], "test": ["Kurztest S6", "026_LZ_Kurztest06_26"], "bild": ["pa.svg", "Welche Klemmen gehören an die Schiene?"], "geraet": false}, {"id": "s7", "nr": 7, "art": "Pflicht", "kurz": "S7", "titel": "Fehlersuche", "ic": "lupe", "info": "Pflicht", "ort": "Messwagen mit Fehlersimulator", "frage": "Frau Dornhöfer: „Warum fällt in Zimmer 7 immer wieder das Bild aus?“", "leit": [["Planen", "Wo messt ihr zuerst?"], ["Durchführen", "Findet zwei Fehler und weist sie nach."], ["Überprüfen", "Wertet die Messung aus dem Altbau aus."]], "mat": [["Stationsblatt 7", "027_LZ_Station07_26", "ab"], ["Infoblatt", "020_LZ_Infoblatt_26", ""], ["Hilfekarten", "090_LZ_Hilfekarten_26", "me"]], "test": ["Kurztest S7", "027_LZ_Kurztest07_26"], "bild": ["messpunkte.svg", "Fehlerbereich halbieren"], "geraet": true}, {"id": "s8", "nr": 8, "art": "Pflicht", "kurz": "S8", "titel": "Koaxialkabel und Dose", "ic": "amp", "info": "Pflicht", "ort": "Werktisch", "frage": "Frau Dornhöfer: „Sind ‚schnell mal draufgedrehte‘ Stecker schlimm?“", "leit": [["Informieren", "Welcher Stecker ist richtig montiert?"], ["Durchführen", "Fertigt zwei Kabel, eines mit Dose."], ["Überprüfen", "Prüft mit dem Multimeter."]], "mat": [["Stationsblatt 8", "028_LZ_Station08_26", "ab"], ["Infoblatt", "020_LZ_Infoblatt_26", ""], ["Hilfekarten", "090_LZ_Hilfekarten_26", "me"]], "test": ["Kurztest S8", "028_LZ_Kurztest08_26"], "bild": ["stecker.svg", "Ein Stecker ist richtig, drei haben einen Fehler"], "geraet": false}, {"id": "s9", "nr": 9, "art": "Pflicht", "kurz": "S9", "titel": "Zwei Satelliten einmessen", "ic": "sat", "info": "Pflicht", "ort": "Dachterrasse, nur mit Lehrkraft", "frage": "Frau Dornhöfer: „Wie bekommen unsere italienischen Gäste ihre Sender?“", "leit": [["Planen", "Welche Einstellungen brauchen Astra und Hotbird?"], ["Durchführen", "Messt den zweiten LNB ein."], ["Überprüfen", "Reicht der MER-Wert auch bei schlechtem Wetter?"]], "mat": [["Stationsblatt 9", "029_LZ_Station09_26", "ab"], ["Infoblatt", "020_LZ_Infoblatt_26", ""], ["Hilfekarten", "090_LZ_Hilfekarten_26", "me"]], "test": ["Kurztest S9", "029_LZ_Kurztest09_26"], "bild": ["multifeed.svg", "Auf welche Seite gehört LNB B?"], "geraet": true}, {"id": "s10", "nr": 10, "art": "Wahl", "kurz": "S10", "titel": "Signalqualität deuten", "ic": "mess", "info": "Wahl", "ort": "Tisch", "frage": "„Der Pegel ist gut. Warum ist das Bild trotzdem schlecht?“", "leit": [["Informieren", "Was zeigen die Konstellationsdiagramme?"], ["Informieren", "Welche Fehlerrate gehört zu welchem System?"], ["Überprüfen", "Beurteilt vier Messungen."]], "mat": [["Stationsblatt 10", "030_LZ_Station10_26", "ab"], ["Infoblatt", "020_LZ_Infoblatt_26", ""], ["Hilfekarten", "090_LZ_Hilfekarten_26", "me"]], "test": ["Kurztest S10", "030_LZ_Kurztest10_26"], "bild": ["konst.png", "Welches Bild zeigt ein gutes Signal?"], "geraet": true}, {"id": "ende", "kurz": "Abschluss", "titel": "Eure Empfehlung", "ic": "tv", "info": "Service-Mappe", "frage": "Meister Kramhöller: „Was empfehlt ihr für jeden Bereich des Hauses, und mit welchem Messwert begründet ihr das?“", "leit": [["Entscheiden", "Wählt für jeden Bereich eine Lösung."], ["Begründen", "Nennt zu jeder Lösung einen Messwert oder eine Rechnung."], ["Offen bleiben", "Sagt ehrlich, was ihr vor Ort noch prüfen müsst."], ["Schlussfolgern", "Schätzt euch in der Punktmatrix ein."]], "mat": [["Service-Mappe", "013_LZ_Service-Mappe_26", "ab"], ["Punktmatrix", "091_LZ_Punktmatrix_26", "me"]], "methode": [["Präsentation", "praesentation"], ["Feedback geben", "feedback"]], "bild": ["pension.svg", "Die Pension Lerchenhof"]}];
+const PLAN=[["7", "8", "9", "3", "1", "W", "4", "W"], ["8", "W", "9", "1", "4", "W", "7", "3"], ["4", "9", "W", "7", "8", "W", "3", "1"], ["1", "9", "3", "8", "W", "4", "W", "7"], ["3", "7", "W", "4", "1", "9", "8", "W"], ["W", "3", "4", "8", "7", "9", "W", "1"], ["8", "4", "W", "1", "3", "7", "9", "W"], ["1", "8", "7", "W", "W", "3", "9", "4"]];
+const lies=id=>{try{return JSON.parse(localStorage.getItem('lz-test-'+id)||'{}').best}catch(e){return undefined}};
+const ok=l=>l.test&&lies(l.test[1])>=80;
+let sel=Math.max(0,LS.findIndex(l=>'#'+l.id===location.hash)),gr=0;
+try{gr=+(localStorage.getItem('lz-gruppe')||0)}catch(e){}
+function kopf(){
+ const p=LS.filter(l=>l.art==='Pflicht'&&ok(l)).length,w=Math.min(2,LS.filter(l=>l.art==='Wahl'&&ok(l)).length);
+ document.getElementById('progtext').textContent=p+' von 6 Pflicht- und '+w+' von 2 Wahlstationen mit bestandenem Kurztest';
+ document.getElementById('progbar').style.width=(p+w)/8*100+'%';
+ document.getElementById('weg').innerHTML=LS.map((l,i)=>`<button data-i="${i}" class="${i===sel?'sel ':''}${ok(l)?'done ':''}${l.art==='Wahl'?'wahl':''}" ${i===sel?'aria-current="true"':''}><span class="bild"><svg viewBox="0 0 40 40" aria-hidden="true">${IC[l.ic]}</svg></span><b>${l.kurz}${ok(l)?' ✓':''}</b><small>${l.info}</small></button>`).join('');
+ document.querySelectorAll('#weg button').forEach(b=>b.onclick=()=>waehle(+b.dataset.i));
+}
+function waehle(i){sel=i;try{history.replaceState(null,'','#'+LS[i].id)}catch(e){}zeichne()}
+function planHtml(){
+ return `<h3>Euer Rotationsplan</h3><div class="schalter"><div class="reihe"><span>Gruppe</span>${'ABCDEFGH'.split('').map((g,i)=>`<button data-g="${i}" aria-pressed="${i===gr}">${g}</button>`).join('')}</div><ol class="runden">${PLAN[gr].map((x,r)=>{const l=LS.find(q=>q.nr===+x);return `<li><b>Runde ${r+1}</b> ${l?`<a href="#${l.id}" data-s="${LS.indexOf(l)}">S${x} ${l.titel}</a>`:([0,3,4,7].includes(r)?'Wahlstation: S2, S5, S6 oder S10':'Wahlstation: S2, S5 oder S10')}</li>`}).join('')}</ol></div>`}
+function zeichne(){
+ kopf();const l=LS[sel],b=l.test?lies(l.test[1]):undefined;
+ const mat=l.mat.map(m=>`<a class="${m[2]}" href="${PDF(m[1])}" target="_blank" rel="noopener"><b>PDF</b>${m[0]}</a>`).join('')
+  +(l.geraet?'<a href="https://bs1-et.github.io/EIE-UeK-KWS-VAROS106/" target="_blank" rel="noopener"><b>WEB</b>Messgerät VAROS 106</a>':'')
+  +(l.methode||[]).map(m=>`<a href="${M+m[1]}" target="_blank" rel="noopener"><b>WEB</b>${m[0]}</a>`).join('');
+ document.getElementById('panel').innerHTML=`<h2>${l.nr?'Station '+l.nr+': ':''}${l.titel}</h2><div class="chips">${l.art?`<span class="chip p">${l.art}</span><span class="chip">45 min</span><span class="chip">${l.ort}</span>`:`<span class="chip p">${l.info}</span>`}</div>
+ <p class="q">${l.frage}</p><div class="sp"><div><h3>Darum geht es</h3><ol class="leit">${l.leit.map(x=>`<li><em>${x[0]}</em>${x[1]}</li>`).join('')}</ol>
+ <h3>Material</h3><div class="mat">${mat}${l.test?`<a class="ts" href="tests/${l.test[1]}.html"><b>TEST</b><span>${l.test[0]}<span class="erg ${b>=80?'':'offen'}">${b===undefined?'noch offen':'bestes Ergebnis '+b+' %'}</span></span></a>`:''}</div></div>
+ <div>${l.extra==='plan'?planHtml():''}${l.bild?`<figure><img src="assets/${l.bild[0]}" alt="${l.bild[1]}"><figcaption>${l.bild[1]}</figcaption></figure>`:''}</div></div>
+ <p class="hinweis">${l.nr===9?'Auf die Dachterrasse nur mit der Lehrkraft. ':''}${l.nr===6?'Teil B nur am abgeschalteten Messwagen, das macht die Lehrkraft. ':''}Die Kontrollkarte liegt an der Station. Zum Üben: <a href="https://bs1-et.github.io/EIE12-UeK-Lernfit/" target="_blank" rel="noopener">Lernfit ÜuK</a>, Thema „Empfangsanlagen verteilen und einmessen“, sobald es freigeschaltet ist.</p>`;
+ document.querySelectorAll('[data-g]').forEach(x=>x.onclick=()=>{gr=+x.dataset.g;try{localStorage.setItem('lz-gruppe',gr)}catch(e){}zeichne()});
+ document.querySelectorAll('[data-s]').forEach(x=>x.onclick=e=>{e.preventDefault();waehle(+x.dataset.s);window.scrollTo(0,0)});
+}
+if(window.LEHRER)document.body.classList.add('l1');
+zeichne();
+</script>
+</body>
+</html>
